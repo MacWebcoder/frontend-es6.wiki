@@ -1,6 +1,6 @@
 ## Ciekawostki
 * jeden z najbardziej popularnych języków programowania na świecie
-* ma 20 lat i przez ten czas mocno ewoluował
+* ma ponad 20 lat i przez ten czas mocno ewoluował
 * pierwszy i wciąż jedyny język skryptowy obsługiwany natywnie przez przeglądarki internetowe
 * początkowo używany głównie do drobnych animacji, zwany również DHTML
 * mocno rozwijany wraz z rozwojem internetu
